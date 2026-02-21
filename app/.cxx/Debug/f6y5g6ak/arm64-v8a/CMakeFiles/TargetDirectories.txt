@@ -1,0 +1,3 @@
+/home/wwhite/git-repos/yap/yap_legacy/app/.cxx/Debug/f6y5g6ak/arm64-v8a/CMakeFiles/moonshine-jni.dir
+/home/wwhite/git-repos/yap/yap_legacy/app/.cxx/Debug/f6y5g6ak/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/wwhite/git-repos/yap/yap_legacy/app/.cxx/Debug/f6y5g6ak/arm64-v8a/CMakeFiles/rebuild_cache.dir
